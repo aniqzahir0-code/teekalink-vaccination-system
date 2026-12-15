@@ -59,17 +59,6 @@ HOW TO RUN
 
 If your MySQL has a password, change $pass in config/db.php.
 
-
-DEMO LOGIN
-----------
-Admin:
-  Username : admin
-  Password : admin123
-
-For Parent and Hospital, register a new account first, or log in with
-the accounts that already exist in the database.
-
-
 PROJECT STRUCTURE
 -----------------
 admin/      Admin pages
